@@ -104,14 +104,13 @@
       "icon": "fa-solid fa-code",
       "keywords": [
         "Python",
-        "R",
         "NumPy",
         "Rasterio",
         "GeoPandas",
         "Shapely",
         "Matplotlib",
         "Object-Oriented Programming Fundamentals",
-        "Git and GitHub"
+        "Git and GitHub Fundamentals"
       ]
     },
     {
@@ -184,31 +183,8 @@
         "Environmental Science",
         "Natural Resource Management"
       ]
-    }
-  ],
-  "projects": [
-    {
-      "name": "DEM Reconstruction Using Local IDW (In Progress)",
-      "summary": "Development of a Python-based local Inverse Distance Weighting interpolation algorithm for reconstructing missing elevation values in digital elevation models.",
-      "highlights": [
-        "Python, NumPy, Rasterio and Matplotlib",
-        "Local neighbourhood interpolation",
-        "Successful reconstruction of 25,000 randomly removed DEM pixels"
-      ],
-      "startDate": "2026-12",
-      "url": "https://github.com/VasilisGIS/dem-idw-reconstruction"
-    },
-    {
-      "name": "Turtle Dove Spatial Patterns",
-      "summary": "Bachelor thesis investigating migration routes, stopover sites and habitat use of European Turtle Doves using GNSS tracking data and GIS.",
-      "highlights": [
-        "Wildlife telemetry",
-        "Spatial and movement data analysis",
-        "Land-cover data integration",
-        "Migration and stopover site identification"
-      ],
-      "endDate": "2025-12",
-      "url": "https://github.com/VasilisGIS/Turtle-Dove-Spatial-Patterns"
+    
+  
     }
   ]
 }
